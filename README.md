@@ -47,7 +47,7 @@ Wszystkie pliki znajdujące się w repozytorium to tylko i wyłącznie skrypty, 
 - **UserSettingsPanel.cs** - panel ustawień użytkownika: prędkość kamery, próg przyspieszenia joysticka, czułość rozglądania i zmiany wysokości oraz język; ustawienia zapisywane są w PlayerPrefs.
 - **SliderValueLabel.cs** - wyświetla bieżącą, minimalną i maksymalną wartość suwaka, a etykieta wartości przesuwa się razem z uchwytem.
 
-### Wielojęzyczność
+### Zarządzanie tłumaczeniem
 - **LocalizationManager.cs** - wczytuje tłumaczenia (polski i angielski) z pliku JSON w folderze `Resources` i powiadamia elementy interfejsu o zmianie języka.
 - **LocalizedText.cs** - ustawia tekst etykiety na podstawie klucza tłumaczenia i odświeża go po zmianie języka.
 - **LocalizedDropdown.cs** - tłumaczy opcje listy rozwijanej na podstawie kluczy tłumaczeń.
